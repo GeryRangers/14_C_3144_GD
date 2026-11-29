@@ -70,7 +70,7 @@ const layanan = (() => {
 })();
 
 try {
-  // Uji 2
+  
   layanan.gantiGateway(new EWallet("EWallet_XXXX"));
   layanan.pesanTiket("TKT-02", 275000);
 } catch (error) {
